@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>サポート | TOEI GO</title>
+  <style>
+    :root {
+      --navy: #0D1F3D;
+      --accent: #1A6FBF;
+      --text: #1a1a1a;
+      --muted: #555;
+      --bg: #f9f9f9;
+      --card: #ffffff;
+      --border: #e0e0e0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      font-size: 15px;
+    }
+    header {
+      background: var(--navy);
+      color: white;
+      padding: 40px 24px 32px;
+      text-align: center;
+    }
+    header .app-name {
+      font-size: 13px;
+      letter-spacing: 0.15em;
+      opacity: 0.7;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+    header h1 {
+      font-size: 26px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    header p {
+      font-size: 14px;
+      opacity: 0.7;
+    }
+    nav {
+      background: var(--navy);
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding: 0 24px;
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+      justify-content: center;
+    }
+    nav a {
+      color: rgba(255,255,255,0.75);
+      text-decoration: none;
+      font-size: 13px;
+      padding: 12px 16px;
+      white-space: nowrap;
+    }
+    nav a:hover { color: white; }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    .hero {
+      text-align: center;
+      padding: 32px 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 32px;
+    }
+    .hero .icon { font-size: 48px; margin-bottom: 12px; }
+    .hero h2 { font-size: 20px; color: var(--navy); margin-bottom: 8px; }
+    .hero p { color: var(--muted); font-size: 14px; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: white;
+      padding: 12px 28px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 15px;
+      text-decoration: none;
+      margin-top: 16px;
+    }
+    .btn:hover { background: #155fa0; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--accent);
+      display: inline-block;
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      padding: 16px 0;
+    }
+    .faq-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .faq-q {
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 8px;
+      display: flex;
+      gap: 10px;
+    }
+    .faq-q::before {
+      content: "Q";
+      background: var(--accent);
+      color: white;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 4px;
+      flex-shrink: 0;
+      height: fit-content;
+      margin-top: 2px;
+    }
+    .faq-a {
+      color: var(--muted);
+      font-size: 14px;
+      padding-left: 34px;
+      line-height: 1.7;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin-top: 8px;
+    }
+    th {
+      background: #f0f4fa;
+      color: var(--navy);
+      font-weight: 600;
+      padding: 10px 12px;
+      text-align: left;
+      border: 1px solid var(--border);
+    }
+    td {
+      padding: 9px 12px;
+      border: 1px solid var(--border);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .notice {
+      background: #F0F4FA;
+      border-left: 4px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 4px;
+      margin-top: 16px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.6);
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 13px;
+    }
+    footer a { color: rgba(255,255,255,0.8); }
+    @media (max-width: 600px) {
+      section { padding: 20px 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="app-name">TOEI GO</div>
+  <h1>サポート</h1>
+  <p>都営バス乗車記録アプリ — 非公式ファンアプリ</p>
+</header>
+
+<nav>
+  <a href="#faq">よくある質問</a>
+  <a href="#features">主な機能</a>
+  <a href="#contact">お問い合わせ</a>
+  <a href="./privacy-policy.html">プライバシーポリシー</a>
+</nav>
+
+<div class="container">
+
+  <div class="hero">
+    <div class="icon">🚌</div>
+    <h2>TOEI GO サポートセンター</h2>
+    <p>お困りのことがあればお気軽にお問い合わせください。<br>通常、平日2〜3営業日以内にご返答します。</p>
+    <a href="mailto:toeigo.support@gmail.com" class="btn">メールで問い合わせる</a>
+  </div>
+
+  <section id="features">
+    <h2>TOEI GO について</h2>
+    <p>TOEI GO は、都営バスファンのための写真投稿型乗車記録アプリです。</p>
+    <table>
+      <tr><th>機能</th><th>説明</th></tr>
+      <tr><td>🗺 系統制覇</td><td>都営バス全150系統の制覇率を可視化</td></tr>
+      <tr><td>📸 乗車記録</td><td>写真を撮って乗車・撮影・目撃を記録</td></tr>
+      <tr><td>🚍 車両図鑑</td><td>車番・ナンバーで車両を収集</td></tr>
+      <tr><td>🏆 ランキング</td><td>総合・系統・車両・月間・フレンドの5タブ</td></tr>
+      <tr><td>🎮 バッジ</td><td>18種のマニア向けバッジを収集</td></tr>
+      <tr><td>🛡 安全機能</td><td>通報・ブロック・アカウント削除</td></tr>
+    </table>
+    <div class="notice">
+      ⚠️ 本アプリは東京都交通局・都営交通とは無関係の非公式ファンアプリです。
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>よくある質問</h2>
+
+    <div class="faq-item">
+      <div class="faq-q">ログインできません</div>
+      <div class="faq-a">
+        Sign in with Apple、Google、X（旧Twitter）のいずれかでサインインできます。ネットワーク接続を確認のうえ、再度お試しください。それでも解決しない場合はお問い合わせください。
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">投稿した写真が反映されません</div>
+      <div class="faq-a">
+        不正対策として、高リスク判定された投稿は審査待ちになることがあります。通常24時間以内に反映されます。バス画像として認識されない写真（バスが小さすぎる等）は除外される場合があります。
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">スコアや制覇数が正しく反映されません</div>
+      <div class="faq-a">
+        アプリを再起動するか、マイページを再度開くと最新データに更新されます。それでも問題が続く場合はお問い合わせください。
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">表示名を変更したい</div>
+      <div class="faq-a">
+        マイページ →「プロフィールを編集」から変更できます。表示名の変更は10日に1回まで可能です。
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">不適切な投稿を見かけました</div>
+      <div class="faq-a">
+        投稿の「…」メニューから通報できます。また、特定のユーザーをブロックすることもできます（マイページ → ブロックリスト）。
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">アカウントを削除したい</div>
+      <div class="faq-a">
+        マイページ →「…」→「アカウントを削除」から削除できます。削除後はすべてのデータが30日以内に完全に消去されます。この操作は取り消せません。
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">Live Photo や GPS ボーナスが付きません</div>
+      <div class="faq-a">
+        Live Photo ボーナス（+10pt）はカメラアプリで Live Photo として撮影した写真を投稿した場合に付与されます。GPS ボーナス（+10pt）は位置情報の利用を許可した状態で投稿した場合に付与されます。設定アプリ → TOEI GO → 位置情報をご確認ください。
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">データを引き継ぎたい（機種変更）</div>
+      <div class="faq-a">
+        同じ Apple ID・Google アカウント・X アカウントでログインすれば、データはそのまま引き継がれます。機種変更後に新しいデバイスでサインインしてください。
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>お問い合わせ</h2>
+    <p>上記のFAQで解決しない場合は、以下の方法でご連絡ください。</p>
+    <table>
+      <tr><th>連絡方法</th><th>詳細</th></tr>
+      <tr><td>アプリ内フォーム</td><td>マイページ →「お問い合わせ」（推奨）</td></tr>
+      <tr><td>メール</td><td><a href="mailto:toeigo.support@gmail.com">toeigo.support@gmail.com</a></td></tr>
+      <tr><td>対応言語</td><td>日本語・英語</td></tr>
+      <tr><td>返答目安</td><td>平日 2〜3 営業日以内</td></tr>
+    </table>
+
+    <div class="notice">
+      お問い合わせの際は、使用デバイス・iOS バージョン・症状の詳細をお知らせいただけると、より迅速にご対応できます。
+    </div>
+
+    <p style="margin-top: 20px;">
+      <strong>運営者:</strong> 平山 凌<br>
+      <strong>プライバシーポリシー:</strong> <a href="./privacy-policy.html">こちらをご覧ください</a>
+    </p>
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2026 TOEI GO — 平山 凌. All rights reserved.</p>
+  <p style="margin-top:8px;">
+    <a href="./support.html">サポート</a> &nbsp;|&nbsp;
+    <a href="./privacy-policy.html">プライバシーポリシー</a>
+  </p>
+  <p style="margin-top:12px; font-size:12px; opacity:0.5;">本アプリは東京都交通局・都営交通と無関係の非公式ファンアプリです。</p>
+</footer>
+
+</body>
+</html>
